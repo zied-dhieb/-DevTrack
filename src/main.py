@@ -5,3 +5,5 @@ version = "1.0.0"
 
 print(f"Application: {app_name}")
 print(f"Version: {version}")
+
+print("Login feature is under development")
