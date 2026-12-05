@@ -1,0 +1,12 @@
+# DevTrack
+
+A fictional task management application.
+
+## Purpose
+This project is our Git and GitHub training environment.
+
+## Technologies
+- Python
+- Git
+- GitHub
+My first Git experiment.
