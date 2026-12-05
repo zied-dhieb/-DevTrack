@@ -1,4 +1,4 @@
-print("Welcome to DevTrack")
+print("Welcome to DevTrack - Master Version")
 
 app_name = "DevTrack"
 version = "1.0.0"
