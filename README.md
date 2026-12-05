@@ -10,3 +10,11 @@ This project is our Git and GitHub training environment.
 - Git
 - GitHub
 My first Git experiment.
+
+## Current Version
+
+Version 1.0.0
+
+## Features
+- Task management
+- User management

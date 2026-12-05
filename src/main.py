@@ -1,1 +1,7 @@
 print("Welcome to DevTrack")
+
+app_name = "DevTrack"
+version = "1.0.0"
+
+print(f"Application: {app_name}")
+print(f"Version: {version}")
