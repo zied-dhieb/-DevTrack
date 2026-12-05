@@ -18,3 +18,10 @@ Version 1.0.0
 ## Features
 - Task management
 - User management
+
+## Learning Progress
+
+- Git fundamentals
+- Branching and merging
+- Merge conflict resolution
+- GitHub integration
