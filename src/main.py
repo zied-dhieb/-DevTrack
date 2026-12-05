@@ -1,4 +1,6 @@
 print("Welcome to DevTrack - Master Version")
+print("Welcome to DevTrack - Login Version")
+
 
 app_name = "DevTrack"
 version = "1.0.0"
