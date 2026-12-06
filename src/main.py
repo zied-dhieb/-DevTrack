@@ -9,3 +9,4 @@ print(f"Application: {app_name}")
 print(f"Version: {version}")
 
 print("Login feature is under development")
+print("Local development update")
