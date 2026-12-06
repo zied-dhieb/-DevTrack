@@ -29,3 +29,7 @@ Version 1.0.0
 - ## Collaboration
 
 This project is also used to practice remote Git workflows.
+
+## Team Collaboration
+
+Practicing collaborative development with GitHub.
