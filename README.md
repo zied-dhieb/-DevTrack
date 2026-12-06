@@ -25,3 +25,7 @@ Version 1.0.0
 - Branching and merging
 - Merge conflict resolution
 - GitHub integration
+
+- ## Collaboration
+
+This project is also used to practice remote Git workflows.
