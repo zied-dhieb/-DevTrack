@@ -33,3 +33,7 @@ This project is also used to practice remote Git workflows.
 ## Team Collaboration
 
 Practicing collaborative development with GitHub.
+
+## Contribution Guidelines
+
+Contributions are welcome. Please submit changes through pull requests.
